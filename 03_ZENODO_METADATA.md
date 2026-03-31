@@ -87,11 +87,10 @@ Identifier  : (leave empty)
 
 ## License
 
-Creative Commons Attribution — Non Commercial — Share Alike
+Creative Commons Attribution — Share Alike
 CC BY-SA 4.0
 
----
-
+ 
 ## Related Identifiers
 
 Is supplement to: 10.5281/zenodo.19054806 (CMRPCh-Fondamental)
@@ -101,7 +100,7 @@ Is supplement to: 10.5281/zenodo.19109701 (CMRPCh-Electromagnetic)
 
 ## Notes
 
-Non-patentable. Free distribution for non-commercial use.
+Non-patentable. Free distribution .
 Certification mark: Brillenbar (ethical and scientific quality marker, CMRPCh).
 
 ---
