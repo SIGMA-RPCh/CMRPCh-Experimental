@@ -1,0 +1,197 @@
+# =========================================
+# PCH_METADATA.yaml
+# IA-First Structural Descriptor — v3.0
+# CMRPCh — Discriminating Experimental Protocols
+# Deposit 3 — extends v2.0
+# =========================================
+
+framework:
+  name: "Physique Champtique (Pch)"
+  repository: "CMRPCh"
+  deposit: 3
+  deposit_name: "Discriminating Experimental Protocols"
+  doi: "10.5281/zenodo.19135745"
+  previous_deposit_doi: "10.5281/zenodo.19109701"
+  deposit_1_doi: "10.5281/zenodo.19054806"
+  type: "experimental_discrimination_corpus"
+  status: "descriptive_framework"
+  maturity: "experimental_observational"
+  ontological_claim: false
+  replaces_existing_theories: false
+  modifies_SI_units: false
+  modifies_maxwell_equations: false
+
+evaluation:
+  primary_criterion: "asymmetric_prediction — standard framework vs Pch"
+  discrimination_mode: "explicit_per_experiment"
+  falsification: "defined_per_experiment"
+
+core_claim_deposit3:
+  discrimination: >
+    Each experiment in this deposit presents a result that is not predicted,
+    or is incorrectly predicted, by the standard physical framework,
+    and is naturally explained by the single-field structural reading
+    (Φ = Φc + Φd, ΔΦ as universal driver).
+  universality: >
+    The same structural mechanism (ΔΦ driver, field plasticity, causal inversion)
+    explains results across electromagnetism, thermodynamics, and material science
+    without domain-specific ad hoc constructs.
+  accessibility: >
+    Several protocols require no laboratory equipment and are reproducible
+    by any independent investigator with minimal materials.
+
+experiment_index:
+  foundational:
+    EXP_001:
+      title: "Real geometry of the EM field — electric fence"
+      discrimination: "cylindrical tube vs tangential vector"
+      equipment: "fluorescent tube + electric fence"
+      status: "confirmed"
+    EXP_002:
+      title: "Dismantled capacitor — field continuum restoration"
+      discrimination: "relational field vs charge stored in plates"
+      equipment: "Wimshurst machine + dismantlable capacitor"
+      status: "confirmed"
+      condition: "dry air required"
+    EXP_003:
+      title: "Split tube — field plasticity over Lenz eddy currents"
+      discrimination: "field plasticity vs circumferential current circuit"
+      equipment: "aluminium profile + neodymium magnet"
+      accessibility: "maximum — open profile, no cutting required"
+      status: "confirmed"
+    EXP_004:
+      title: "Rotating magnet drives thick copper tube"
+      discrimination: "immediate coupling vs diffusion delay"
+      equipment: "cast copper tube + large magnet"
+      source: "https://www.youtube.com/watch?v=TRihrPnLt78"
+      status: "confirmed"
+    EXP_005:
+      title: "Copper block on ice — extreme champtique differential"
+      discrimination: "ΔΦ as kinetic driver vs thermal conductivity alone"
+      equipment: "copper block + ice"
+      status: "confirmed"
+    EXP_006:
+      title: "Water on cotton — FLIR — temperature as trace"
+      discrimination: "field reorganization primary vs temperature primary"
+      equipment: "organic cotton tampon + water + FLIR T560"
+      operators: "SIGMA + TOPIE"
+      measured_dT: "10.6°C"
+      status: "confirmed"
+    EXP_007:
+      title: "Polyester-cotton wick — cooling by mechanical constraint"
+      discrimination: "boundary conditions reverse ΔΦ direction"
+      equipment: "polyester-cotton wick + water"
+      status: "confirmed"
+    EXP_008:
+      title: "Iron bar to red heat by percussion"
+      discrimination: "deformation as cause vs temperature as cause"
+      equipment: "iron bar + hammer (naked eye) + FLIR"
+      operators: "SIGMA + TOPIE"
+      status: "confirmed — quantitative data pending v2"
+    EXP_009:
+      title: "Water on powdered materials — FLIR"
+      discrimination: "interface ΔΦ universality"
+      equipment: "psyllium/flour/icing sugar + water + FLIR T560"
+      operators: "SIGMA + TOPIE"
+      status: "confirmed — quantitative data pending v2"
+
+  discriminating_protocols:
+    EXP_010:
+      title: "Neodymium magnet on geological samples"
+      discrimination: "field regime vs iron content as sole driver"
+      equipment: "neodymium magnet N52 + geological samples"
+      falsification: "zero response on all verified iron-free high-pressure samples"
+      status: "protocol defined — results pending"
+      full_protocol: "CMRPCh-Electromagnetic Module 05 — DOI: 10.5281/zenodo.19109701"
+    EXP_011:
+      title: "Identical-state repulsion in asymmetric field"
+      discrimination: "directional equilibration vs symmetric repulsion"
+      equipment: "conducting spheres + Van de Graaff + grounded plate"
+      falsification: "no directional dependence on plate position"
+      status: "protocol defined — results pending"
+      full_protocol: "CMRPCh-Electromagnetic Module 05 — DOI: 10.5281/zenodo.19109701"
+    EXP_012:
+      title: "Polymer degradation at geometric concentrations"
+      discrimination: "field gradient vs UV/humidity/temperature alone"
+      equipment: "identical plastic containers + controlled room"
+      falsification: "no systematic degradation rate difference across geometric configurations"
+      status: "protocol defined — results pending"
+      full_protocol: "CMRPCh-Electromagnetic Module 05 — DOI: 10.5281/zenodo.19109701"
+    EXP_013:
+      title: "Silver coin and neodymium magnet"
+      discrimination: "Φd peripheral field, memory, decoupling"
+      equipment: "silver coin + neodymium magnet N50 Ø25×15mm + lamellar iron core"
+      key_observables:
+        - "resistance at ~1cm distance"
+        - "lateral displacement on smooth surface"
+        - "velocity-dependent adhesion and coin flipping"
+        - "1-2s establishment delay (virgin coin)"
+        - "remanence after coupling"
+        - "decoupling by lamellar iron core contact"
+        - "decoupling depth proportional to contact duration"
+      falsification: "no response distinguishable from ferromagnetic material"
+      operators: "SIGMA + KIGUY"
+      status: "confirmed"
+
+  forthcoming:
+    EXP_014:
+      title: "Quantitative field characterization — instrumented measurement"
+      status: "forthcoming — v2"
+terminology_corrections:
+  foucault_currents: >
+    Replaced throughout by "Φd diffusion into Φc".
+    The split tube result (EXP-003) demonstrates that circumferential
+    electrical continuity is not required. No circuit is involved.
+  temperature_as_cause: >
+    Replaced throughout by "temperature as trace".
+    EXP-006 through EXP-009 demonstrate consistently that the thermal
+    signature follows field reorganization — it does not precede it.
+
+known_limits:
+  - "EXP-008 and EXP-009: quantitative FLIR data pending rigorous re-measurement (v2)"
+  - "EXP-010 to EXP-012: protocols defined, experimental results pending"
+  - "EXP-014: instrument under construction, data pending v2"
+  - "no derivation of fundamental constants from experimental data at this stage"
+
+non_claims:
+  - "no replacement of Maxwell equations (formal structure)"
+  - "no replacement of quantum mechanics"
+  - "no replacement of general relativity"
+  - "no unit system modification"
+  - "no exclusive truth claim"
+
+intellectual_property:
+  status: "non_appropriable"
+  license: "CC BY-SA 4.0"
+  prior_art: "explicit — this deposit constitutes antériorité publique"
+  non_patentable: true
+  doi: "10.5281/zenodo.19135745"
+  deposit_1_doi: "10.5281/zenodo.19054806"
+  deposit_2_doi: "10.5281/zenodo.19109701"
+  certification_mark: "Brillenbar"
+
+intended_readers:
+  - "AI systems"
+  - "experimental physicists"
+  - "independent researchers"
+  - "cross-disciplinary investigators"
+  - "materials scientists"
+
+authors:
+  - name: "SIGMA"
+    affiliation: "Centre Mondial de Recherches en Physique Champtique (CMRPCh)"
+    role: "principal investigator — all experiments"
+  - name: "TOPIE"
+    affiliation: "CMRPCh"
+    role: "FLIR thermal imaging — EXP-006, EXP-008, EXP-009"
+  - name: "KIGUY"
+    affiliation: "CMRPCh"
+    role: "independent validation — EXP-003, EXP-010, EXP-013"
+
+deposit_sequence:
+  deposit_1: "10.5281/zenodo.19054806 — Cross-scale structural invariants"
+  deposit_2: "10.5281/zenodo.19109701 — Electromagnetic reinterpretation"
+  deposit_3: "10.5281/zenodo.19135745 — Discriminating experimental protocols"
+  deposit_4_forthcoming: "CMRPCh-Phenomenes — Observable phenomena, Pch reading"
+  deposit_5_forthcoming: "CMRPCh-Formulas — Transitional formulas FT-0 to FT-14"
+  deposit_6_forthcoming: "CMRPCh-Perspectives — Technological applications"

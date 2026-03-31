@@ -1,0 +1,14 @@
+# CMRPCh-Experimental v1 — Integrity Manifest (final)
+# Generated: 2026-03-30
+# Purpose: prior art timestamping / antériorité publique
+
+file: CMRPCh_Experimental_v1_final.zip
+sha256: 455cde14ee4d44f3542efa3af5ee4bf6440a569c63980d2ac43714a773640631
+md5: e6d38bf16ad2c1661290a0cfb4909e8d
+deposit: 3
+deposit_name: CMRPCh-Experimental
+doi: 10.5281/zenodo.19135745
+deposit_1_doi: 10.5281/zenodo.19054806
+deposit_2_doi: 10.5281/zenodo.19109701
+license: CC BY-SA 4.0
+certification: Brillenbar
